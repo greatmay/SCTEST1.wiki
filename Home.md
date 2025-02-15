@@ -1,4 +1,5 @@
-Welcome to the SCTEST1 for senior mobile developer !
+Welcome to the SCTEST1 for senior mobile developer 
+
 Assignment : make the android application
 
 Objective 
