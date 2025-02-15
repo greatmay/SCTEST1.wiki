@@ -1,5 +1,5 @@
-Welcome to the SCTEST1 wiki!
-Assignment make the android application
+Welcome to the SCTEST1 for senior mobile developer !
+Assignment : make the android application
 
 Objective 
 * android can send JSON data between Kotlin and CPP  
